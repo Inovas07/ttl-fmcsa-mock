@@ -1,0 +1,13 @@
+{
+  "content": {
+    "carrier": {
+      "dotNumber": 3104527,
+      "legalName": "IRONRIDGE FREIGHT LINES LLC",
+      "dbaName": null,
+      "allowedToOperate": "Y",
+      "statusCode": "A",
+      "phyCity": "PITTSBURGH",
+      "phyState": "PA"
+    }
+  }
+}
