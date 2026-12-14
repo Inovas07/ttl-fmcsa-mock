@@ -1,0 +1,13 @@
+{
+  "content": {
+    "carrier": {
+      "dotNumber": 2896140,
+      "legalName": "BLUE SUMMIT TRANSPORTATION CO",
+      "dbaName": "BLUE SUMMIT TRANSPORT",
+      "allowedToOperate": "Y",
+      "statusCode": "A",
+      "phyCity": "COLUMBUS",
+      "phyState": "OH"
+    }
+  }
+}
