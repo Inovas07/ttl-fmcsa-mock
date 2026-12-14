@@ -1,0 +1,13 @@
+{
+  "content": {
+    "carrier": {
+      "dotNumber": 2714359,
+      "legalName": "NORTHLINE LOGISTICS INC",
+      "dbaName": null,
+      "allowedToOperate": "N",
+      "statusCode": "I",
+      "phyCity": "MINNEAPOLIS",
+      "phyState": "MN"
+    }
+  }
+}
